@@ -1,0 +1,12 @@
+Assistant desktop manager agent.
+Learns your daily routines on the computer (llm training) - basically everything you do on computer
+Has the ability to manage desktop applications (putting shortcuts on desktop and deleting them based on your needs, pre-sets up and opens applications based on learnt behavior  )
+Can work in shift schedule, recognises hand gestures (to either open focus modes, applications,delay predicted/intended schedule, postpone activity with popup message or hand gesture..)
+First popup is reminder of intended schedule, second one is for canceling the daily schedule for that day
+
+
+1. How will it learn our day to day (analise daily computer usage)
+2. How to put into raw data that it can learn on
+3. LLM training on raw data (schedule/daily routine), has ability to open/close pre-given applications, history of opened and closed apps, 
+4. Upgrade with hand gestures for instructions, ease of work, with separate model that can recognise hand gestures and inputs data into LLM that can act on it
+5. reminders of intended schedule (if you want to continue, skip etc)
